@@ -1,0 +1,6 @@
+Welcome to the BlokTech wiki!
+
+Technical research
+Concepts
+Job stories
+Requirements
