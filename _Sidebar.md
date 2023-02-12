@@ -1,6 +1,6 @@
 ## Concept | 
 * [Idea & Concept](https://github.com/Bryan-OF/BlokTech/wiki/Idea-&-Concept)
-* [Target Audience](https://github.com/Bryan-OF/BlokTech/wiki/Target-Audience))
+* [Target Audience](https://github.com/Bryan-OF/BlokTech/wiki/Target-Audience)
 * [Job Stories](https://github.com/Bryan-OF/BlokTech/wiki/Job-Stories)
 * [Requirements](https://github.com/Bryan-OF/BlokTech/wiki/Requirements)
 * [Design & Styling](https://github.com/Bryan-OF/BlokTech/wiki/Design-&-Styling)
