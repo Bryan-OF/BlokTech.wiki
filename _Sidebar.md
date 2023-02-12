@@ -1,10 +1,10 @@
 ## Concept | 
 * [Idea & Concept](https://github.com/Bryan-OF/BlokTech/wiki/Idea-&-Concept)
-* [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
-* [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
-* [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
+* [Target Audience](https://github.com/Bryan-OF/BlokTech/wiki/Target-Audience))
+* [Job Stories](https://github.com/Bryan-OF/BlokTech/wiki/Job-Stories)
+* [Requirements](https://github.com/Bryan-OF/BlokTech/wiki/Requirements)
+* [Design & Styling](https://github.com/Bryan-OF/BlokTech/wiki/Design-&-Styling)
+* [Interface](https://github.com/Bryan-OF/BlokTech/wiki/Interface)
 
 ## Configuration | 
 * [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
