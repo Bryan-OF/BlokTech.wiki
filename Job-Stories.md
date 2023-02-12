@@ -1,4 +1,4 @@
-Job Story #1
+## Job Story #1
 Voor: Een nieuwe gebruiker is geïnteresseerd in het vinden van spelers om mee te spelen.
 
 Tijdens: De gebruiker maakt een profiel aan, vult zijn gegevens in en bekijkt vervolgens de profielen van andere gebruikers.
@@ -7,7 +7,7 @@ Na: De gebruiker heeft een profiel aangemaakt en kan zijn informatie delen met a
 
 
 
-Job Story #2
+## Job Story #2
 Voor: De gebruiker is nieuw op de web app en zoekt een groep die hetzelfde spel speelt als zij.
 
 Tijdens: De gebruiker maakt een post zodat andere gebruikers die dezelfde motivatie hebben zich bij hun groep kunnen aansluiten.
