@@ -1,4 +1,4 @@
-## Webapplicatie Concept: Game Together
+# Webapplicatie Concept: Game Together
 
 Het doel van mijn web app is om mensen die de dezelfde game hebben bij elkaar te brengen. Ik kwam op het idee om een app te maken met het thema "games", omdat dit mijn eigen hobby is.
 
