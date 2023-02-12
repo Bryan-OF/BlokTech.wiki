@@ -6,7 +6,7 @@ Met "Game Together" kun je een groep samenstellen om samen een bepaald spel te s
 
 Het vinden van geschikte spelers voor je groep kan echter een probleem zijn als je niemand kent die het spel ook speelt, vooral als het om een oud spel gaat. Met deze app kun je echter zien welke mensen bepaalde spellen spelen en op zoek zijn naar een teamlid.
 
-Op de app vind je diverse informatie over deze spelers, zoals:
+### ## Op de app vind je diverse informatie over deze spelers, zoals:
 
 - Welke game hebben en willen spelen
 - Hun Gebruikers naam
