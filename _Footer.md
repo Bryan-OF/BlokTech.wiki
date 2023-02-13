@@ -1,1 +1,1 @@
-Wiki for Blok Tech | Bryan Ortiz Franco | YOUR_CLASS |
+Wiki for Blok Tech | Bryan Ortiz Franco | TEC1 |
