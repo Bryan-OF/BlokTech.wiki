@@ -1,3 +1,3 @@
 # Moodboard #1
 
-![BlokTech1 - Moodboard](https://user-images.githubusercontent.com/112858653/218458467-b6d5069a-6b4f-4112-b86c-45742d699a1d.jpg)
+![BlokTech1 - Moodboard](https://user-images.githubusercontent.com/112858653/218458662-b31a94f0-9880-4a66-83f9-d45eff884c64.png)
