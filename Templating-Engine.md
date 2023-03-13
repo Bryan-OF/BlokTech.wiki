@@ -1,1 +1,5 @@
-templating engine
+EJS (Embedded JavaScript) is een populaire templating-engine waarmee ontwikkelaars HTML-opmaak kunnen genereren met JavaScript. Het gebruikt een eenvoudige syntaxis die gemakkelijk te leren en te begrijpen is, waardoor het een populaire keuze is voor webontwikkelaars. Dit is ook de reden waarom mijn docenten EJS aanraadden, omdat het eenvoudig genoeg is om te begrijpen en toe te passen op mijn project.
+
+Een nuttige eigenschap van EJS is de mogelijkheid om gemakkelijk gegevens door te geven tussen client-side en server-side. Het staat ook voorwaardelijke verklaringen, lussen en partials toe, wat het makkelijk maakt om dynamische webpagina's te maken. Een ander voordeel van EJS is dat het kan worden gebruikt met verschillende backend frameworks, waaronder Node.js en Express.
+
+Ik heb verschillende extra plugins geconfigureerd om de functionaliteit van EJS te verbeteren, waaronder cors, dotenv, express, MongoDB, Mongoose en Multer. Deze plugins hebben mij geholpen om bestanden te uploaden, om te gaan met HTTP-verzoeken en -reacties, en om gegevens op te slaan in een database. Hierdoor kon ik de functionaliteit van EJS aanzienlijk verbeteren en het ontwikkelingsproces vereenvoudigen.
