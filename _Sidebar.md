@@ -19,7 +19,7 @@
 
 ## Client-side | 
 * [Progressive Enhancement](https://github.com/Bryan-OF/BlokTech/wiki/Progressive-Enhancement)
-* [API's research](https://github.com/cmda-bt/Bryan-OF/BlokTech/wiki/API's-Research)
+* [API's research](https://github.com/Bryan-OF/BlokTech/wiki/API's-Research)
 * [Client-side Component](https://github.com/Bryan-OF/BlokTech/wiki/Client-side-Component)
 
 ## Meta | 
