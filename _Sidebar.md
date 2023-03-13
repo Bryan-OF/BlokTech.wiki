@@ -13,7 +13,7 @@
 * [Deployment](https://github.com/Bryan-OF/BlokTech/wiki/Deployment)
 
 ## Server-side | 
-* [Templating engine](https://github.com/cmda-bt/pt-course-21-22/wiki/templating)
+* [Templating engine](https://github.com/Bryan-OF/BlokTech/wiki/Templating-Engine)
 * [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
 * [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
 
