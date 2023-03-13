@@ -18,11 +18,11 @@
 * [Database structure](https://github.com/Bryan-OF/BlokTech/wiki/Database-Structure)
 
 ## Client-side | 
-* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
-* [API's research](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
-* [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
+* [Progressive Enhancement](https://github.com/Bryan-OF/BlokTech/wiki/Progressive-Enhancement)
+* [API's research](https://github.com/cmda-bt/Bryan-OF/BlokTech/wiki/API's-Research)
+* [Client-side Component](https://github.com/Bryan-OF/BlokTech/wiki/Client-side-Component)
 
 ## Meta | 
-* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
+* [Feedback](https://github.com/Bryan-OF/BlokTech/wiki/Feedback)
+* [Process](https://github.com/Bryan-OF/BlokTech/wiki/Progress)
+* [Resources](https://github.com/Bryan-OF/BlokTech/wiki/Resources)
