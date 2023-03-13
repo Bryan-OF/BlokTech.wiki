@@ -6,3 +6,4 @@ Verder werkte je aan je wiki om de opdrachten van de eerste week af te ronden. T
 
 Over het algemeen was de eerste week van het project vrij rustig en kon je goed bijblijven.
 
+## Week 2
