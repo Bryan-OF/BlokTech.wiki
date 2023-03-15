@@ -1,8 +1,5 @@
-Write about what deployment services you researched and how you deployed your web application.
+Als ik meer tijd en ervaring had, had ik Heroku gebruikt als deployment service voor mijn project. Heroku is een populaire PaaS-provider waarmee je snel en gemakkelijk webapplicaties kunt deployen. Om Heroku als deployment service te gebruiken, moet je eerst een account aanmaken en de Heroku CLI (Command Line Interface) op je computer installeren.
 
-- What deployment services did you look at how did you decide what deployment service to use?
-- What did you need to set-up or configurate to get your web app up and running?
-- What errors / problems did you encouter when deploying?
+Met de Heroku CLI kun je je projecten met Git naar Heroku deployen. Hiervoor moet je een nieuwe Git repository aanmaken en de code naar de Heroku remote repository pushen. Om je project op Heroku te laten werken, moet je een Heroku app maken en deze configureren met de juiste buildpacks en omgevingsvariabelen.
 
-Op dit moment heb ik deze pagina niet ingevuld omdat ik niet de nodige informatie heb om het in te vullen.
-Sorry voor het ongemak, ik zal dit in de toekomst aanpassen.
+Als je Heroku gebruikt, kun je problemen tegenkomen zoals configuratie-instellingen of andere problemen bij het deployen naar Heroku. Heroku biedt gelukkig verschillende hulpmiddelen en bronnen, zoals logboeken en ondersteuningsforums.
