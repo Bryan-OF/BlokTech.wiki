@@ -1,10 +1,5 @@
-Write about how you structured your server and the client / server flow.
+Ik heb mijn server gemaakt met JavaScript en Node.js. Om verzoeken van een client te verwerken, gebruik ik Express.js. Voor de database gebruikte ik MongoDB met Mongoose.js. Ik gebruikte ook andere bibliotheken zoals cors, dotenv, ejs en multer.
 
-- How does the client / server flow work in your application?
-- What data gets send form the client to the server?
-- What do you do with the data on the server? (clean / filter etc.)
-- How did you structure your routes (did you mvc)?
+Om mijn server te structureren heb ik het MVC-patroon gevolgd. Routes worden opgeslagen in de map "routes", modellen in de map "models" en views in de map "views".
 
-
-Op dit moment heb ik deze pagina niet ingevuld omdat ik niet de nodige informatie heb om het in te vullen.
-Sorry voor het ongemak, ik zal dit in de toekomst aanpassen.
+Wanneer een cliënt een verzoek stuurt, wordt dit verzoek verwerkt door de routers en controllers van Express.js. De gegevens die van de client naar de server worden gestuurd, worden gevalideerd om alleen geldige gegevens in de database op te slaan. Dit zorgt ervoor dat de database niet wordt vervuild met ongeldige gegevens.
