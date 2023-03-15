@@ -1,10 +1,3 @@
-Write about what client or third party you researched and why you used specific API's for your feature.
+Voor mijn project wilde ik gebruikers de mogelijkheid geven om hun favoriete videogames op te slaan, zodat ze hun collectie snel en gemakkelijk konden bekijken en beheren. Na wat onderzoek vond ik de Steam Web API documentatie een veelbelovende optie, omdat deze API ontwikkelaars toegang geeft tot een schat aan informatie over videogames, zoals titels en beschrijvingen.
 
-- What web API's did you find that could be implemented in your project?
-- What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
-- Did the API hav exactly the data you were looking for or did you need to combine multiple API calls?
-- How does the web API work?
-- If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
-
-Op dit moment heb ik deze pagina niet ingevuld omdat ik niet de nodige informatie heb om het in te vullen.
-Sorry voor het ongemak, ik zal dit in de toekomst aanpassen.
+Vanwege mijn beperkte ervaring en tijdsbeperkingen besloot ik echter de Web API niet te implementeren. In plaats daarvan koos ik ervoor een eenvoudige opslagfunctie in mijn eigen applicatie te bouwen, waar gebruikers handmatig de gegevens van hun favoriete videogames konden aanklikken. Dit bleek een effectieve oplossing, omdat het de gebruikerservaring vereenvoudigde en de functionaliteit van de applicatie niet in gevaar bracht.
