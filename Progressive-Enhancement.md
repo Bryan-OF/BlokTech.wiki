@@ -1,7 +1,1 @@
-Explain in your own words what a progressive enhancement is. Then document the research you did on your progressive enhancement feature.
-
-- What examples did you find?
-- Did you make any sketches of your progressive enhancement idea?
-
-Op dit moment heb ik deze pagina niet ingevuld omdat ik niet de nodige informatie heb om het in te vullen.
-Sorry voor het ongemak, ik zal dit in de toekomst aanpassen.
+Progressive enhancement is een webontwikkelingstechniek waarbij je begint met een basisversie van een website of applicatie die werkt op alle apparaten en browsers. Vervolgens voeg je meer geavanceerde functies toe voor gebruikers met nieuwere apparaten of betere browsers. Het idee is om een functionele ervaring te creëren voor iedereen en deze vervolgens te verbeteren voor degenen die toegang hebben tot meer geavanceerde functies.
