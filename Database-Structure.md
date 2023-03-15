@@ -1,10 +1,1 @@
-Write about you modelled your database.
-
-- What data types are you using based on your input fields?
-- How did you structure your database (datamodel)?
-- What does the document structure look like in MongoDB?
-- Did you use multiple collections?
-- It can be helpful to visualize the database with diagrams or screenshots of your cluster.
-
-Op dit moment heb ik deze pagina niet ingevuld omdat ik niet de nodige informatie heb om het in te vullen.
-Sorry voor het ongemak, ik zal dit in de toekomst aanpassen.
+Voor mijn project maak ik gebruik van de MongoDB-databaseservice, die mij werd aangeraden door mijn school en waar ik nog niet bekend mee was. Ik heb ervoor gekozen om MongoDB te gebruiken in plaats van Mongoose. Mijn database bevat twee databases genaamd "gameTogether-db" en "test", elk met een verzameling genaamd "likes". In de "likes"-verzameling sla ik informatie op over de likes die gebruikers geven aan de inhoud op mijn website, inclusief de ID van de inhoud, de ID van de gebruiker en de welke game ze hebben geliked.
