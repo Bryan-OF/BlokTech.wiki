@@ -23,6 +23,7 @@
 - Accessing EJS variable in Javascript logic. (z.d.). Stack Overflow. https://stackoverflow.com/questions/11289793/accessing-ejs-variable-in-javascript-logic
 - Should PUT and DELETE be used in forms? (z.d.). Stack Overflow. https://stackoverflow.com/questions/5162960/should-put-and-delete-be-used-in-forms
 - JavaScript Array some(): Check If at Least one Element Passes a Test. (2022, 15 februari). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-array-some/
+- XMLHttpRequest - Web APIs | MDN. (2023, 18 februari). https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest
 
 ## MongoDB
 - Node.js MongoDB Insert. (z.d.-b). https://www.w3schools.com/nodejs/nodejs_mongodb_insert.asp
