@@ -39,6 +39,7 @@
 - npm: mongoose. (z.d.). npm. https://www.npmjs.com/package/mongoose
 
 ## Troubleshooting
+- OpenAI. (z.d.). https://openai.com/
 - HTML script tag. (z.d.). https://www.w3schools.com/tags/tag_script.asp
 - Node.js MongoDB Insert. (z.d.). https://www.w3schools.com/nodejs/nodejs_mongodb_insert.asp
 - MongooseError [MongooseServerSelectionError]: connection  to 52.6.250.237:27017 closed. (z.d.). Stack Overflow. https://stackoverflow.com/questions/60431996/mongooseerror-mongooseserverselectionerror-connection-monitor-to-52-6-250-2
