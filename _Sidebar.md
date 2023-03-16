@@ -23,6 +23,5 @@
 * [Client-side Component](https://github.com/Bryan-OF/BlokTech/wiki/Client-side-Component)
 
 ## Meta | 
-* [Feedback](https://github.com/Bryan-OF/BlokTech/wiki/Feedback)
 * [Process](https://github.com/Bryan-OF/BlokTech/wiki/Progress)
 * [Resources](https://github.com/Bryan-OF/BlokTech/wiki/Resources)
