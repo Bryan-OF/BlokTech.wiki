@@ -11,6 +11,10 @@
 - Copes, F. (z.d.). flaviocopes.com. https://flaviocopes.com/express-send-json-response/
 - V. (z.d.-c). How to Deploy an Express.js Application to Vercel. Vercel Documentation. https://vercel.com/guides/using-express-with-vercel
 - Blok Tech. (2020, 4 december). College Express.js - be() [Video]. YouTube. https://www.youtube.com/watch?v=SRHQ3FM39Qg
+- How to reload the page using Express? (z.d.-b). Stack Overflow. https://stackoverflow.com/questions/57732886/how-to-reload-the-page-using-express
+- Express.js - how to reload page after inserting data to the database. (z.d.). Stack Overflow. https://stackoverflow.com/questions/69146086/express-js-how-to-reload-page-after-inserting-data-to-the-database
+- Lacerda, C. (2021, 8 juni). Automatically refresh the browser on Node / Express server changes 🚀 DEV Community. https://dev.to/cassiolacerda/automatically-refresh-the-browser-on-node-express-server-changes-x1f680-1k0o
+- 
 
 ## EJS
 - How do you do a for loop/for each in EJS? (z.d.). Stack Overflow. https://stackoverflow.com/questions/49264980/how-do-you-do-a-for-loop-for-each-in-ejs
@@ -24,6 +28,7 @@
 - Should PUT and DELETE be used in forms? (z.d.). Stack Overflow. https://stackoverflow.com/questions/5162960/should-put-and-delete-be-used-in-forms
 - JavaScript Array some(): Check If at Least one Element Passes a Test. (2022, 15 februari). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-array-some/
 - XMLHttpRequest - Web APIs | MDN. (2023, 18 februari). https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest
+- Where to find EJS-Lint output, and what should it look like? (z.d.). Stack Overflow. https://stackoverflow.com/questions/61257061/where-to-find-ejs-lint-output-and-what-should-it-look-like
 
 ## MongoDB
 - Node.js MongoDB Insert. (z.d.-b). https://www.w3schools.com/nodejs/nodejs_mongodb_insert.asp
@@ -47,3 +52,9 @@
 - SyntaxError: Unexpected identifier in index.ejs while compiling ejs. (z.d.). Stack Overflow. https://stackoverflow.com/questions/59313305/syntaxerror-unexpected-identifier-in-index-ejs-while-compiling-ejs
 - nodejs and ejs : “var” is not defined. (z.d.). Stack Overflow. https://stackoverflow.com/questions/73507575/nodejs-and-ejs-var-is-not-defined
 - Please enter a commit message to explain why this merge is necessary, especially if it merges an updated upstream into a topic branch. (z.d.). Stack Overflow. https://stackoverflow.com/questions/19085807/please-enter-a-commit-message-to-explain-why-this-merge-is-necessary-especially
+- Why is the directory throwing 404 when rendering ejs. (z.d.). Stack Overflow. https://stackoverflow.com/questions/37494643/why-is-the-directory-throwing-404-when-rendering-ejs
+- expressjs. (2021, 22 april). express/404.ejs at master · expressjs/express. GitHub. https://github.com/expressjs/express/blob/master/examples/error-pages/views/404.ejs
+- GeeksforGeeks. (2023, 2 januari). How to Redirect 404 errors to a page in Express.js. https://www.geeksforgeeks.org/how-to-redirect-404-errors-to-a-page-in-express-js/
+- How do I refresh browser from server-side with node.js? (z.d.). Stack Overflow. https://stackoverflow.com/questions/60115833/how-do-i-refresh-browser-from-server-side-with-node-js
+- Refresh front and backend changes to browser with Express, LiveReload and Nodemon. (z.d.). byte archer. https://bytearcher.com/articles/refresh-changes-browser-express-livereload-nodemon/
+- 
