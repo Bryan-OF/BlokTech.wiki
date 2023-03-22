@@ -14,6 +14,7 @@
 - How to reload the page using Express? (z.d.-b). Stack Overflow. https://stackoverflow.com/questions/57732886/how-to-reload-the-page-using-express
 - Express.js - how to reload page after inserting data to the database. (z.d.). Stack Overflow. https://stackoverflow.com/questions/69146086/express-js-how-to-reload-page-after-inserting-data-to-the-database
 - Lacerda, C. (2021, 8 juni). Automatically refresh the browser on Node / Express server changes 🚀 DEV Community. https://dev.to/cassiolacerda/automatically-refresh-the-browser-on-node-express-server-changes-x1f680-1k0o
+- How to reload current page in Express.js? (z.d.). Stack Overflow. https://stackoverflow.com/questions/15825333/how-to-reload-current-page-in-express-js
 - 
 
 ## EJS
@@ -29,10 +30,12 @@
 - JavaScript Array some(): Check If at Least one Element Passes a Test. (2022, 15 februari). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-array-some/
 - XMLHttpRequest - Web APIs | MDN. (2023, 18 februari). https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest
 - Where to find EJS-Lint output, and what should it look like? (z.d.). Stack Overflow. https://stackoverflow.com/questions/61257061/where-to-find-ejs-lint-output-and-what-should-it-look-like
+- R. (z.d.). GitHub - RyanZim/EJS-Lint: Linter/Syntax Checker for EJS Templates. GitHub. https://github.com/RyanZim/EJS-Lint
 
 ## MongoDB
 - Node.js MongoDB Insert. (z.d.-b). https://www.w3schools.com/nodejs/nodejs_mongodb_insert.asp
 - MongoDB Query, find all by userID. (z.d.). Stack Overflow. https://stackoverflow.com/questions/45617525/mongodb-query-find-all-by-userid
+- db.collection.deleteOne() — MongoDB Manual. (z.d.). https://www.mongodb.com/docs/manual/reference/method/db.collection.deleteOne/
 
 ## Editor config
 - EditorConfig Team. (z.d.). EditorConfig. https://editorconfig.org/
@@ -43,6 +46,7 @@
 ## NPM
 - npm: multer. (z.d.). npm. https://www.npmjs.com/package/multer#readme
 - npm: mongoose. (z.d.). npm. https://www.npmjs.com/package/mongoose
+- Install · Prettier. (z.d.). https://prettier.io/docs/en/install.html#git-hooks
 
 ## Troubleshooting
 - OpenAI. (z.d.). https://openai.com/
@@ -57,4 +61,6 @@
 - GeeksforGeeks. (2023, 2 januari). How to Redirect 404 errors to a page in Express.js. https://www.geeksforgeeks.org/how-to-redirect-404-errors-to-a-page-in-express-js/
 - How do I refresh browser from server-side with node.js? (z.d.). Stack Overflow. https://stackoverflow.com/questions/60115833/how-do-i-refresh-browser-from-server-side-with-node-js
 - Refresh front and backend changes to browser with Express, LiveReload and Nodemon. (z.d.). byte archer. https://bytearcher.com/articles/refresh-changes-browser-express-livereload-nodemon/
+- How to refresh or reload a page with timeout in javascript or jquery. (z.d.). Stack Overflow. https://stackoverflow.com/questions/42013358/how-to-refresh-or-reload-a-page-with-timeout-in-javascript-or-jquery
+- error ReferenceError: ObjectID is not defined. (z.d.). Stack Overflow. https://stackoverflow.com/questions/22143090/error-referenceerror-objectid-is-not-defined
 - 
