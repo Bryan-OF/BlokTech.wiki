@@ -40,6 +40,11 @@
 ## Editor config
 - EditorConfig Team. (z.d.). EditorConfig. https://editorconfig.org/
 
+## javascript function
+- freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+- Ubah, K. (2021, 2 juni). Fetch API – How to Make a GET Request and POST Request in JavaScript. freeCodeCamp.org. https://www.freecodecamp.org/news/how-to-make-api-calls-with-fetch/
+- inspiration: K. (z.d.-a). project_tech/java.js at main · KyaraFrankena/project_tech. GitHub. https://github.com/KyaraFrankena/project_tech/blob/main/static/script/java.js
+
 ## API Platform
 - Postman. (z.d.). https://www.postman.com/
 
@@ -63,4 +68,3 @@
 - Refresh front and backend changes to browser with Express, LiveReload and Nodemon. (z.d.). byte archer. https://bytearcher.com/articles/refresh-changes-browser-express-livereload-nodemon/
 - How to refresh or reload a page with timeout in javascript or jquery. (z.d.). Stack Overflow. https://stackoverflow.com/questions/42013358/how-to-refresh-or-reload-a-page-with-timeout-in-javascript-or-jquery
 - error ReferenceError: ObjectID is not defined. (z.d.). Stack Overflow. https://stackoverflow.com/questions/22143090/error-referenceerror-objectid-is-not-defined
-- 
