@@ -4,6 +4,6 @@ Voor het werken met GitHub gebruik ik zowel de commandline als de GUI. Voor de c
 
 Ik ben geen problemen tegengekomen bij het opzetten van GitHub, maar ik ben af en toe merge conflicten tegengekomen bij het samenvoegen van branches, maar deze zijn snel opgelost na het vragen van hulp.
 
-Momenteel gebruik ik geen persoonlijk toegangscode om mijn repositories te beheren. Maar als ik in de toekomst meer ervaring heb met SSH, zou ik kunnen overwegen om er over te stappen.
+Momenteel gebruik ik een persoonlijk toegangscode om mijn repositories te beheren. Dit doe ik met een SSH-key, maar dit doe ik alleen als ik met mijn teamproject werk.
 
 Kort gezegd gebruik ik versiebeheer met GitHub om mijn projecten te beheren en te delen met anderen. Ik commit mijn wijzigingen regelmatig, schrijf duidelijke commit-berichten en gebruik zowel de commandoregel als de GUI om mijn repositories te beheren.
