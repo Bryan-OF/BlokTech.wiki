@@ -1,7 +1,12 @@
-Bij het onderzoek naar Linters is een van de door mij meest gebruikte Linter Prettier. Prettier is een code formatter die automatisch code formatteert volgens een set regels die kan worden geconfigureerd. Het ondersteunt een groot aantal programmeertalen en is eenvoudig te installeren en te integreren in uw project.
+# Linters, Standaarden en Formatters
 
-Een van de belangrijkste redenen waarom ik Prettier gebruik is dat het automatisch code opmaakt, waardoor het makkelijker te lezen is en ook makkelijker te onderhouden en te debuggen.
+## Introductie 
+Linters en formatters zijn hulpmiddelen die helpen bij het ontdekken en voorkomen van fouten in code, het verbeteren van de algehele kwaliteit en leesbaarheid, en het automatisch formatteren van code volgens bepaalde regels. In dit overzicht worden de linters en formatters besproken die ik in dit project heb gebruikt.
 
-Om Prettier te gebruiken met VSCode heb ik het geïnstalleerd via de extensie tab van VSCode. Eenmaal geïnstalleerd heb ik de extensie configureren om Prettier te gebruiken als de standaard code formatter. Je kunt dit doen via de VSCode instellingen, waar je het pad naar uw Prettier installatie kunt opgeven en regels kunt instellen die u wilt afdwingen.
+## ESLint 
+ESLint is een populaire linter voor het analyseren van JavaScript-code op fouten en problemen die de kwaliteit en prestaties kunnen beïnvloeden. Het biedt aanpasbare instellingen om aan individuele behoeften te voldoen. Ik heb deze linter gekozen omdat het door mijn docenten werd geadviseerd om te gebruiken, maar ook vanwege de handige check-ups die het uitvoert voor mijn code.
 
-Overal is Prettier een handige code formatter die een waardevolle toevoeging kan zijn aan elk project. Of je het nu gebruikt via de VSCode extensie of als onderdeel van je NPM run scripts, het kan ervoor zorgen dat je code altijd consistent geformatteerd is en op een manier die het makkelijk maakt om te lezen en te begrijpen.
+## Prettier 
+Prettier is een code formatter die automatisch code formatteert volgens een set geconfigureerde regels. Het ondersteunt een groot aantal programmeertalen en is eenvoudig te installeren en te integreren in uw project. Prettier maakt code makkelijker te lezen, onderhouden en debuggen. Ik vind het belangrijk om mijn code er netjes uit te laten zien, waardoor ik deze voor al mijn projecten gebruik.
+
+Voor dit project heb ik Prettier en ESLint geïnstalleerd binnen mijn project, zodat het standaard in mijn project aanwezig is.
