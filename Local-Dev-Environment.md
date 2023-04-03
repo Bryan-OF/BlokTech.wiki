@@ -1,4 +1,4 @@
-## Local Dev Environment
+# Introductie 
 In dit deel laat ik zien hoe ik mijn lokale ontwikkelomgeving heb opgezet. Bij het werken aan een applicatie of software gebruik ik meestal een teksteditor. Een teksteditor biedt handige functies die het coderen vergemakkelijken. Bovendien kun je vaak extensies downloaden die extra functionaliteit bieden in de teksteditor zelf. Dit is mijn simpele lokale ontwikkelomgeving, inclusief de code-editor, thema's, lettertypen en extensies. In de toekomst wil ik nog wat verbeteringen aanbrengen, zoals het aanpassen van dotfiles en het verbeteren van mijn CLI-ervaring.
 
 ## Code-editors
