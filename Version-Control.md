@@ -9,10 +9,10 @@ Bij het schrijven van commit-berichten ben ik zo duidelijk mogelijk en beschrijf
 ## GitHub-gebruik
 ### Commandline
 Voor het werken met GitHub gebruik ik zowel de commandline als de GUI. Voor de commandline gebruik ik vaak de volgende commando's:
-• git add
-• git commit
-• git push
-• git pull
+• `git add`
+• `git commit`
+• `git push`
+• `git pull`
 
 ## GUI
 Voor de GUI gebruik ik voornamelijk de eigen interface van GitHub om mijn repositories te beheren.
