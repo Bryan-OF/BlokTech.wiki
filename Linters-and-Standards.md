@@ -9,4 +9,5 @@ ESLint is een populaire linter voor het analyseren van JavaScript-code op fouten
 ## [Prettier](https://prettier.io/)
 Prettier is een code formatter die automatisch code formatteert volgens een set geconfigureerde regels. Het ondersteunt een groot aantal programmeertalen en is eenvoudig te installeren en te integreren in uw project. Prettier maakt code makkelijker te lezen, onderhouden en debuggen. Ik vind het belangrijk om mijn code er netjes uit te laten zien, waardoor ik deze voor al mijn projecten gebruik.
 
+## Implementatie en gebruik
 Voor dit project heb ik Prettier en ESLint geïnstalleerd binnen mijn project, zodat het standaard in mijn project aanwezig is.
