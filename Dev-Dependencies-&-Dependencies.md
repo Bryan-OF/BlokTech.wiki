@@ -5,7 +5,7 @@ Dependencies zijn externe bibliotheken of modules die nodig zijn om het software
 NPM is een tool voor het beheren van pakketten (codebibliotheken) in een Node.js-project. Het helpt je bij het vinden, installeren en bijhouden van de versies van de dependencies en dev dependencies die je project nodig heeft.
 
 ### Gebruikte pakketten:
-- Body-parser: Middleware voor het parsen van het lichaam van inkomende HTTP-verzoeken in Express.
+- body-parser: Middleware voor het parsen van het lichaam van inkomende HTTP-verzoeken in Express.
 - cors: Middleware om Cross-Origin Resource Sharing (CORS) in Express toe te staan.
 - dotenv: Module voor het toepassen van omgevingsvariabelen uit een .env-bestand in een Node.js bestand.
 - ejs: Engine voor het renderen van dynamische HTML-pagina's met Node.js.
