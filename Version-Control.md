@@ -1,6 +1,4 @@
-# Game Together: Version Control
-
-## Introductie
+# Introductie
 Voor ons Backend project gebruiken we Git en GitHub voor versiebeheer om de code, documentatie en samenwerking te beheren. Deze pagina legt uit hoe onze GitHub-repository is georganiseerd en hoe we Version Control toepassen.
 
 ## Commit-berichten
