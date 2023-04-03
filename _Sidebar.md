@@ -10,7 +10,7 @@
 * [Version Control](https://github.com/Bryan-OF/BlokTech/wiki/Version-Control)
 * [Local Dev Environment](https://github.com/Bryan-OF/BlokTech/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/Bryan-OF/BlokTech/wiki/Linters-and-Standards)
-* [Deployment](https://github.com/Bryan-OF/BlokTech/wiki/Dev-Dependencies-&-Dependencies)
+* [Deployment](https://github.com/Bryan-OF/BlokTech/wiki/Deployment)
 
 ## Server-side | 
 * [Templating engine](https://github.com/Bryan-OF/BlokTech/wiki/Templating-Engine)
