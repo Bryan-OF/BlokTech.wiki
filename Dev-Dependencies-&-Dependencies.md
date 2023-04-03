@@ -1,5 +1,31 @@
-Als ik meer tijd en ervaring had, had ik Heroku gebruikt als deployment service voor mijn project. Heroku is een populaire PaaS-provider waarmee je snel en gemakkelijk webapplicaties kunt deployen. Om Heroku als deployment service te gebruiken, moet je eerst een account aanmaken en de Heroku CLI (Command Line Interface) op je computer installeren.
+## Dependencies
+Dependencies zijn externe bibliotheken of modules die nodig zijn om het softwareproject te laten functioneren. Ze bevatten code en functies geschreven door anderen, waardoor je tijd bespaart en je kunt concentreren op de unieke aspecten van je project.
 
-Met de Heroku CLI kun je je projecten met Git naar Heroku deployen. Hiervoor moet je een nieuwe Git repository aanmaken en de code naar de Heroku remote repository pushen. Om je project op Heroku te laten werken, moet je een Heroku app maken en deze configureren met de juiste buildpacks en omgevingsvariabelen.
+## NPM (Node Package Manager)
+NPM is een tool voor het beheren van pakketten (codebibliotheken) in een Node.js-project. Het helpt je bij het vinden, installeren en bijhouden van de versies van de dependencies en dev dependencies die je project nodig heeft.
 
-Als je Heroku gebruikt, kun je problemen tegenkomen zoals configuratie-instellingen of andere problemen bij het deployen naar Heroku. Heroku biedt gelukkig verschillende hulpmiddelen en bronnen, zoals logboeken en ondersteuningsforums.
+### Gebruikte pakketten:
+- Body-parser: Middleware voor het parsen van het lichaam van inkomende HTTP-verzoeken in Express.
+- cors: Middleware om Cross-Origin Resource Sharing (CORS) in Express toe te staan.
+- dotenv: Module voor het toepassen van omgevingsvariabelen uit een .env-bestand in een Node.js bestand.
+- ejs: Engine voor het renderen van dynamische HTML-pagina's met Node.js.
+- express: Framework systeem voor Node.js, voor het definiëren van routes, HTTP-verzoeken en responsen, en het toepassen van middleware.
+- mongodb: Module om verbinding te maken met een MongoDB-database in Node.js.
+- mongoose: Een MongoDB object-document mapper (ODM) voor eenvoudiger schema-validatie, query-bouw en beheer van MongoDB-documenten.
+- multer: Middleware voor het verwerken van multipart/form-data (zoals het uploaden van bestanden) in Express.
+
+## Dev Dependencies
+Dev Dependencies zijn specifieke dependencies die alleen nodig zijn tijdens de ontwikkeling van het project. Ze helpen bij het testen, controleren en formatteren van de code, maar zijn niet vereist om het project te laten werken in productie.
+
+### Gebruikte pakketten:
+- Ejs-lint: Linter voor het controleren van de syntax en stijl van EJS-templates.
+- Nodemon: Tool om Node.js toepassingen automatisch opnieuw te laten starten bij wijzigingen in de code.
+- Prettier: Code formatter voor het automatisch opschonen en consistent maken van de code.
+
+## NPM Scripts
+NPM-scripts zijn opdrachten die kunnen worden uitgevoerd om specifieke taken uit te voeren in het project.
+
+### Gebruikte scripts:
+- `npm run start`: voert een command `start` uit de Node.js applicatie met nodemon.
+- `lint:ejs`: Voer ejslint uit op alle EJS-bestanden.
+- `format`: Controleer de code op naleving van Prettier-codeformatting.
