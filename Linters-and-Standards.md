@@ -1,6 +1,4 @@
-# Linters, Standaarden en Formatters
-
-## Introductie 
+# Introductie 
 Linters en formatters zijn hulpmiddelen die helpen bij het ontdekken en voorkomen van fouten in code, het verbeteren van de algehele kwaliteit en leesbaarheid, en het automatisch formatteren van code volgens bepaalde regels. In dit overzicht worden de linters en formatters besproken die ik in dit project heb gebruikt.
 
 ## [ESLint](https://eslint.org/)
