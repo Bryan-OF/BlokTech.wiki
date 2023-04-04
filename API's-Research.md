@@ -12,7 +12,7 @@ Vanwege mijn beperkte ervaring en tijdsbeperkingen besloot ik echter de Web API 
 Ik heb dit gedaan door de Fetch functie te implementeren om uit mijn eigen opslagfunctie te pakken en het uit te werken voor mijn applicatie.
 
 ## Hieronder vindt je de code die ik heb gebruikt voor mijn Fetch API:
-```
+```ruby
 // This function is executed when the DOM is loaded
 document.addEventListener("DOMContentLoaded", function () {
   // Find all 'game-form' elements and attach a submit event listener
