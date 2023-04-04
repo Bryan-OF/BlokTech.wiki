@@ -6,7 +6,7 @@ Ik heb client-side progressive enhancement toegepast om de gebruikerservaring va
 ## JavaScript
 Ik heb slechts één script.js bestand gemaakt om de client-side functionaliteit te creëren. De belangrijkste functies zijn like en unlike, die worden gebruikt om respectievelijk spellen toe te voegen of te verwijderen uit de favorieten van de gebruiker. Deze functies sturen een POST-verzoek naar de server met de vereiste gegevens (gameId, userId en likeId). Na succesvolle verwerking wordt de pagina opnieuw geladen om de bijgewerkte lijst met favorieten weer te geven.
 
-## Welke ES6-functies pas ik toe?
+## ES6-functie
 In dit project maak ik gebruik van enkele ES6-functies zoals de fetch API voor het ophalen van gegevens van de zelfgemaakte spellenlijst.
 
 ## HTML, EJS en CSS
