@@ -78,7 +78,7 @@ function unlike(likeId, userId) {
 ```
 
 ## De code werkt als volgt:
-1. Wachten tot de pagina is geladen: Wanneer de DOM (Document Object Model) volledig is geladen, wordt de eventlistener (DOMContentLoaded) uitgevoerd. Deze zorgt ervoor dat de rest van de code pas wordt uitgevoerd nadat de pagina is geladen.
+`1.` Wachten tot de pagina is geladen: Wanneer de DOM (Document Object Model) volledig is geladen, wordt de eventlistener (DOMContentLoaded) uitgevoerd. Deze zorgt ervoor dat de rest van de code pas wordt uitgevoerd nadat de pagina is geladen.
 2. Zoeken naar 'game-form' elementen: De code zoekt op de pagina naar elementen met de klasse 'game-form'.
 3. Actie bij indienen van formulier: Wanneer een gebruiker een 'game-form' formulier indient, wordt de bijbehorende actie uitgevoerd zonder de pagina te vernieuwen.
 4. Gegevens ophalen: De code haalt de 'gameId' en 'userId' gegevens op van de ingediende knop.
