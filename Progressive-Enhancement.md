@@ -2,9 +2,9 @@ Progressive enhancement is een webontwikkelingstechniek waarbij je begint met ee
 
 Progressive enhancement houdt in dat je start met een solide basis door eerst een goed functionerende HTML-code te schrijven. Vervolgens geef je vorm aan de inhoud met CSS. Op dat punt heb je een aantrekkelijke basis, waarna je interactieve elementen kunt toevoegen met JavaScript. In plaats van het veelgebruikte taartvoorbeeld, gebruik ik het voorbeeld van een Kinder Surprise-ei om progressive enhancement uit te leggen.
 
-- Het speelgoed staat voor de content = Goed functionerende HTML
-- De schil vertegenwoordigt de styling = Mooie vormgeving met behulp van CSS
-- De chocolade ei symboliseert interactiviteit = extra functionaliteiten dankzij het gebruik van JavaScript
+- Het speelgoed staat voor de content = `Goed functionerende HTML`
+- De schil vertegenwoordigt de styling = `Mooie vormgeving met behulp van CSS`
+- De chocolade ei symboliseert interactiviteit = `Extra functionaliteiten dankzij het gebruik van JavaScript`
 
 ![metafoor_3_lagen](https://user-images.githubusercontent.com/112858653/229793749-aa8402af-40ee-4bc3-a69d-39118353fc58.png)
 
