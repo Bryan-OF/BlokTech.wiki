@@ -7,7 +7,7 @@ Ik heb client-side progressive enhancement toegepast om de gebruikerservaring va
 Ik heb slechts één script.js bestand gemaakt om de client-side functionaliteit te creëren. De belangrijkste functies zijn like en unlike, die worden gebruikt om respectievelijk spellen toe te voegen of te verwijderen uit de favorieten van de gebruiker. Deze functies sturen een POST-verzoek naar de server met de vereiste gegevens (gameId, userId en likeId). Na succesvolle verwerking wordt de pagina opnieuw geladen om de bijgewerkte lijst met favorieten weer te geven.
 
 ## ES6-functie
-In dit project maak ik gebruik van enkele ES6-functies zoals de fetch API voor het ophalen van gegevens van de zelfgemaakte spellenlijst.
+In dit project maak ik gebruik van enkele ES6-functies zoals JSON.stringify voor het formatteren van objecten naar JSON-strings en de fetch API voor het ophalen van gegevens van de zelfgemaakte spellenlijst.
 
 ## HTML, EJS en CSS
 Ik gebruik EJS-templates voor het genereren van dynamische HTML-pagina's, zoals index.ejs en profile.ejs. Deze bestanden bevatten de hoofdstructuur van de pagina's en gebruiken EJS-syntaxis om dynamisch gegevens in de pagina in te voegen, zoals een lijst met spellen of favoriete spellen van de gebruiker. De CSS-styling is vrij eenvoudig gehouden, aangezien de focus voornamelijk lag op het ontwikkelen van het project.
