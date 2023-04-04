@@ -79,9 +79,15 @@ function unlike(likeId, userId) {
 
 ## De code werkt als volgt:
 `1.` Wachten tot de pagina is geladen: Wanneer de DOM (Document Object Model) volledig is geladen, wordt de eventlistener (DOMContentLoaded) uitgevoerd. Deze zorgt ervoor dat de rest van de code pas wordt uitgevoerd nadat de pagina is geladen.
+
 `2.` Zoeken naar 'game-form' elementen: De code zoekt op de pagina naar elementen met de klasse 'game-form'.
+
 `3.` Actie bij indienen van formulier: Wanneer een gebruiker een 'game-form' formulier indient, wordt de bijbehorende actie uitgevoerd zonder de pagina te vernieuwen.
+
 `4.` Gegevens ophalen: De code haalt de 'gameId' en 'userId' gegevens op van de ingediende knop.
+
 `5.` Functies 'like' of 'unlike': Afhankelijk van de klasse van de knop ('add-button' of 'remove-button') voert de code de 'like'- of 'unlike'-functie uit.
+
 `6.` 'Like' of 'unlike' verzenden: De 'like'- of 'unlike'-functies sturen informatie naar de server met behulp van de 'fetch'-methode. Deze methode verstuurt 'POST'-verzoeken met de 'gameId', 'userId
+
 `7.` De pagina wordt herladen door de 'window.location.reload()' zodat de veranderingen meteen te zien zijn.
