@@ -18,10 +18,10 @@ Op basis van de invoervelden in mijn toepassing gebruik ik de volgende gegevenst
 ## Documentstructuur in MongoDB
 Dit is een voorbeeld van hoe mijn document in de "likes"-verzameling er als uit ziet:
 
-[
+```
 {
     "_id": ObjectId("507f1f77bcf86cd799439011"),
     "gameId": 1,
     "userId": 1
 }
-]
+```
