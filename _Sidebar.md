@@ -14,8 +14,8 @@
 
 ## Server-side | 
 * [Templating engine](https://github.com/Bryan-OF/BlokTech/wiki/Templating-Engine)
-* [Application structure](https://github.com/Bryan-OF/BlokTech/wiki/Application-Structure)
-* [Database structure](https://github.com/Bryan-OF/BlokTech/wiki/Database-Structure)
+* [Application & Database Structure](https://github.com/Bryan-OF/BlokTech/wiki/Application-&-Database-Structure)
+* [HTTP-Status](https://github.com/Bryan-OF/BlokTech/wiki/Database-Structure)
 
 ## Client-side | 
 * [Progressive Enhancement](https://github.com/Bryan-OF/BlokTech/wiki/Progressive-Enhancement)
