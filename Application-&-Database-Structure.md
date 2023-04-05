@@ -3,11 +3,11 @@ Ik heb mijn applicatie gebouwd met behulp van JavaScript en Node.js. Om verzoeke
 
 ## Applicatie
 Mijn applicatie bestaat uit 2 pagina's:
-1. **Homepagina**: Toont alle beschikbare Games
-2. **Profile**: Toont de specifieke games die de gebruiker heeft gelikt. 
+1. **Homepagina**: Hier worden alle beschikbare games getoond.
+2. **Profile**: Deze pagina toont de specifieke games die de gebruiker geliket heeft.
 
 ## Database Modellering
-Ik maak gebruik van MongoDB, een NoSQL-database die gegevens opslaat in flexibele, JSON-achtige documenten die BSON worden genoemd. Ik gebruik twee databases genaamd "gameTogether-db" en "test", elk met een verzameling genaamd "likes". In de "likes"-verzameling sla ik informatie op over de likes die gebruikers geven aan de inhoud op mijn website, de ID van de inhoud en de ID van de gebruiker.
+Ik maak gebruik van MongoDB, een NoSQL-database die gegevens opslaat in flexibele, JSON-achtige documenten die BSON worden genoemd. Er is één database, "gameTogether-db", met een enkele verzameling "likes". In deze verzameling worden gegevens opgeslagen over de likes die gebruikers aan de inhoud op de website geven, inclusief de ID van de games en de ID van de gebruiker.
 
 ## Gegevenstypen
 Op basis van de invoervelden in mijn toepassing gebruik ik de volgende gegevenstypen:
@@ -25,3 +25,6 @@ Dit is een voorbeeld van hoe mijn document in de "likes"-verzameling er als uit 
     "userId": 1
 }
 ```
+
+## Technologieën
+We gebruiken EJS (Embedded JavaScript) templates om data uit de database te presenteren in de applicatie.
