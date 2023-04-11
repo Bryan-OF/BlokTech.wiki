@@ -1,5 +1,5 @@
 # Introductie 
-In dit deel laat ik zien hoe ik mijn lokale ontwikkelomgeving heb opgezet. Bij het werken aan een applicatie of software gebruik ik meestal een teksteditor. Een teksteditor biedt handige functies die het coderen vergemakkelijken. Bovendien kun je vaak extensies downloaden die extra functionaliteit bieden in de teksteditor zelf. Dit is mijn simpele lokale ontwikkelomgeving, inclusief de code-editor, thema's, lettertypen en extensies. In de toekomst wil ik nog wat verbeteringen aanbrengen, zoals het aanpassen van dotfiles en het verbeteren van mijn CLI-ervaring.
+In dit deel zal ik mijn lokale ontwikkelomgeving beschrijven. Wanneer ik werk aan applicaties of software, gebruik ik meestal een teksteditor. Een teksteditor biedt handige functies die het coderen makkelijker maken, plus extensies kunnen vaak gedownload worden voor extra functionaliteiten binnen de teksteditor zelf. Deze eenvoudige lokale omgeving bevat code editors, thema's, lettertypes en extensies; in de toekomst zou ik sommige aspecten willen verbeteren, zoals het wijzigen van dotfiles-instellingen en het aanscherpen van mijn CLI-ervaring.
 
 ## Code-editors
 Ik gebruik Visual Studio Code (VSC) als mijn code-editor omdat het gebruiksvriendelijk is en veel nuttige functies heeft, zoals syntax highlighting, code formatting en debugging tools. Ik gebruik het al sinds ik met deze opleiding ben begonnen en het is heel handig om mee te werken. Sinds het begin van het tweede schooljaar heb ik ook CodePen uitgeprobeerd voor online code snippets en demo's. Het is snel te gebruiken en ik kan projecten later naar VSC sturen als het project te groot wordt.
@@ -15,7 +15,7 @@ Mijn favoriete thema is Material Theme Darker High Contrast omdat het donker is 
 - Material Icon Theme is een extensie die ik ben aangeraden door een van mijn klasgenoten om makkelijk mijn mappenstructuur te zien.
 
 ## CLI (Command Line Interface)
-In dit project zijn er een paar belangrijke commando's voor de Command Line Interface (CLI) die je vaak zult gebruiken. Hieronder vind je een uitleg van veelvoorkomende commando's om goed door je terminal te navigeren.
+Er zijn enkele essentiële commando's voor het gebruik van de Command Line Interface (CLI). Hieronder staat een overzicht van veelgebruikte CLI-commando's om het navigeren door je terminal te vergemakkelijken.
 
 ### Belangrijke commando's van GIT
 - git add . // voegt alle bestanden in de huidige directory toe
