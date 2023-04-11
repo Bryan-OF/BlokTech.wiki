@@ -1,23 +1,15 @@
-## Mijn target audience zijn gamers die zoeken naar andere gamers om samen mee te gamen.
+## Mijn doelgroep zijn gamers die andere gamers opzoeken om met elkaar te game.
 
 ### - Wat weet ik over gamers:
-Ik weet uit ervaring dat gaming niet alleen leuk is, maar ook verschillende voordelen heeft. Games kunnen ook een gevoel van vervulling en voldoening geven, vooral wanneer je een bepaald doel hebt bereikt of een moeilijke level hebt voltooid. Naast het spelen van games, heb ik ook gemerkt dat er een hele gemeenschap rond deze hobby bestaat. Er zijn talloze online platforms waar gamers met elkaar kunnen communiceren, waaronder het delen van strategieën en het uitwisselen van tips. Het is geweldig om te zien hoe mensen van over de hele wereld, ongeacht hun leeftijd of achtergrond, samen kunnen komen en contact kunnen leggen via een gedeelde interesse.
+Gamen kan leuk zijn, maar heeft ook veel negatieve kanten. Uit mijn ervaring geven games vaak een gevoel van verlies en hulpeloosheid wanneer je een doel niet haalt of een moeilijk level niet haalt. Naast het spelen van games is er ook het community-gevoel rond deze hobby: er zijn talloze online platforms waar gamers met elkaar kunnen communiceren door strategieën en tips uit te wisselen. Zelf zit ik in een groep met vrienden die ik online heb leren kennen en die in Amerika en in Afrika wonen.
 
-### - Wensen en uitdagingen:
-Gamers willen mensen vinden die dezelfde game spelen en beschikbaar zijn voor een gaming sessie.
-Ze kunnen het moeilijk vinden om contact te maken met nieuwe gamers die vergelijkbare vaardigheidsniveaus of speelstijlen hebben.
-Ze kunnen taalbarrières ervaren bij het contact leggen met gamers uit verschillende landen.
-Ze kunnen zich zorgen maken over de veiligheid en betrouwbaarheid van de mensen met wie ze online in contact komen.
+### - Wensen en behoeftes:
+Gamers komen graag in contact met anderen met dezelfde interesses, passies en beschikbaarheid voor gamesessies. Uit mijn eigen onderzoek en ervaring blijkt dat sommige gamers het een uitdaging vinden om contact te leggen met nieuwe gamers uit andere landen. Ze kunnen te maken krijgen met taalbarrières, leeftijdsverschillen en tijdsverschillen wanneer ze online willen communiceren en gamen.
 
-### - Meer informatie:
-Je kunt meer informatie over gamers en hun voorkeuren vinden via online gaming-communities, forums en sociale-mediagroepen. Het kan ook nuttig zijn om enquêtes of interviews met gamers te houden om hun behoeften en uitdagingen beter te begrijpen.
+### Hoe zou je andere gamers kunnen spreken:
+Om andere gamers te vragen naar hun voorkeuren en wat voor hun belangrijk vinden bij het zoeken naar vrienden om samen te gamen, kun je gebruik maken van online communities, forums en social media websites zoals Discord en Reddit. Hier zijn enkele mogelijke vragen die u zou kunnen stellen:
 
-
-### Gesprekken voeren met enkele leden van de doelgroep:
-Je kunt gamers bereiken via online communities, forums en social-media websites om hen te vragen naar hun voorkeuren en wat ze belangrijk vinden bij het vinden van vrienden om games mee te spelen. Enkele mogelijke vragen om te stellen zijn:
-
-- Wat zijn uw grootste uitdagingen bij het vinden van vrienden om games mee te spelen?
-- Hoe zoekt u nieuwe spelers om zich bij uw groep aan te sluiten?
-- Wat vindt u belangerijk bij het beslissen om een nieuwe vriend aan te nemen?
-- Hoe belangrijk is het voor u om gamers te vinden met vergelijkbare vaardigheidsniveaus of speelstijlen?
-- Welke functies of informatie zouden het meest nuttig zijn voor u bij het gebruik van een app om contact te maken met andere gamers?
+- Wat zijn je belangrijkste motivaties bij het zoeken naar vrienden om samen te gamen?
+- Hoe kies je een nieuwe speler voor je groep?
+- Hoe belangrijk is het voor je om spelers te vinden met een vergelijkbaar spelniveau?
+- Welke eigenschappen of informatie zou voor jou het nuttigst zijn als je een app gebruikt om in contact te komen met andere gamers?
