@@ -1,8 +1,8 @@
 ## Dependencies
-Dependencies zijn externe bibliotheken of modules die nodig zijn om het softwareproject te laten functioneren. Ze bevatten code en functies geschreven door anderen, waardoor je tijd bespaart en je kunt concentreren op de unieke aspecten van je project.
+Dependencies verwijzen naar externe bibliotheken van modules die nodig zijn voor de goede werking van uw softwareproject. Ze bevatten code en functies die door anderen zijn gemaakt, waardoor je tijd bespaart en je je kunt concentreren op de unieke aspecten van je project.
 
 ## NPM (Node Package Manager)
-NPM is een tool voor het beheren van pakketten (codebibliotheken) in een Node.js-project. Het helpt je bij het vinden, installeren en bijhouden van de versies van de dependencies en dev dependencies die je project nodig heeft.
+NPM is een hulpmiddel voor het beheer van pakketten (codebibliotheken) binnen Node.js projecten. Het helpt je bij het ontdekken, installeren en updaten van versies van dependencies en dev dependencies die je project nodig heeft.
 
 ### Gebruikte pakketten:
 - [cors](https://www.npmjs.com/package/cors): Middleware om Cross-Origin Resource Sharing (CORS) in Express toe te staan.
