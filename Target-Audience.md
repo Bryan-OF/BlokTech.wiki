@@ -1,5 +1,3 @@
-Target Audience
-
 Mijn target audience zijn gamers die zoeken naar andere gamers om samen mee te gamen.
 
 - Wat weet ik over gamers:
