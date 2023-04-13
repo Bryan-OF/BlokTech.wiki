@@ -1,5 +1,6 @@
-# Introductie 
-Linters en formatters zijn hulpmiddelen die helpen bij het ontdekken en voorkomen van fouten in code, het verbeteren van de algehele kwaliteit en leesbaarheid, en het automatisch formatteren van code volgens bepaalde regels. In dit overzicht worden de linters en formatters besproken die ik in dit project heb gebruikt.
+Linters en formatters zijn hulpmiddelen die helpen bij het ontdekken en voorkomen van fouten in code, het verbeteren van de algehele kwaliteit en leesbaarheid, en het automatisch formatteren van code volgens bepaalde regels. In dit overzicht worden de linters en formatters besproken die ik in dit project heb gebruikt en onderzoek naar heb gedaan om te gebruiken bij mijn project.
+
+
 
 ## [ESLint](https://eslint.org/)
 ESLint is een populaire linter voor het analyseren van JavaScript-code op fouten en problemen die de kwaliteit en prestaties kunnen beïnvloeden. Het biedt aanpasbare instellingen om aan individuele behoeften te voldoen. Ik heb deze linter gekozen omdat het door mijn docenten werd geadviseerd om te gebruiken, maar ook vanwege de handige check-ups die het uitvoert voor mijn code.
