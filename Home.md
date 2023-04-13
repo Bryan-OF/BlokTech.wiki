@@ -1,3 +1,5 @@
+![Game-together-banner](https://user-images.githubusercontent.com/112858653/231904972-50c135ea-7ab4-46bc-938f-b4f85c05c661.png)
+
 Welkom op mijn BlokTech wiki!
 Dit is mijn BlokTech Project: Game Together, de webapplicatie die gamers helpt samen te spelen. Game Together is een Social-Media programma die gamers kunnen gebruiken om makkelijker groepen samen te stellen. Met Game Together kun je een online groupen aanmaken om samen een bepaald spel te spelen, andere spelers aan je team toevoegen als je spelers nodig hebt, en chatten om in communicatie met elkaar te blijven.
 
