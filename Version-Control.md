@@ -1,8 +1,23 @@
-# Introductie
-Voor ons Backend project gebruiken we Git en GitHub voor versiebeheer om de code, documentatie en samenwerking te beheren. Deze pagina legt uit hoe onze GitHub-repository is georganiseerd en hoe we Version Control toepassen.
+Voor ons Backend project gebruiken we Git en GitHub voor Version Control om de code, documentatie en samenwerking te beheren. Deze pagina legt uit hoe onze GitHub-repository is georganiseerd en hoe we Version Control toepassen.
 
-## Commit-berichten
-Bij het schrijven van commit-berichten ben ik zo duidelijk mogelijk en beschrijf ik de wijzigingen die ik heb aangebracht. Ik probeer ook consistent te blijven in mijn schrijfstijl, zodat het voor iedereen duidelijk is.
+## Commit messages
+Wanneer ik commit messages schrijf, probeer ik zo duidelijk mogelijk te zijn en de wijzigingen die ik heb gemaakt te beschrijven. Ik probeer ook consistent te blijven in mijn schrijfstijl, zodat het voor iedereen duidelijk is.
+
+### Een effectief commit message volgt meestal deze opmaak:
+- Een tag aan het begin van je commit message dat aangeeft wat je hebt aangepast hebt
+- Een korte en duidelijke samenvatting van de wijzigingen die zijn toegepast aan het project. 
+
+### Hier zien je voorbeelden van een goede korte  commit messages:
+``` FIX: voor bugfixes ```
+DOC: commentaar voor verduidelijking of documentatie
+FEAT: toevoegen van nieuwe code of functies
+REFACTOR: refactoring om code te verbeteren
+ADD: aanmaken of bewerken van mapstructuur, toevoegen van bestanden
+
+### Tips: Commit messages zijn meestal korter dan 50 woorden, dus wees kort en duidelijk.
+
+## Externe Description:
+Als ik een commit maak, zet ik in de externe beschrijving meestal een meer gedetailleerde uitleg van wat ik heb aangepast, inclusief een beschrijving van de code die ik heb toegepast of veranderd. Dit helpt zodat anderen de context en het doel van de commit beter kunnen begrijpen.
 
 ## GitHub-gebruik
 ### Commandline
@@ -21,5 +36,4 @@ Ik ben geen problemen tegengekomen bij het opzetten van GitHub, maar ik ben af e
 ## Persoonlijke toegangscode en SSH
 Momenteel gebruik ik geen persoonlijke toegangscode om mijn eigen repositories te beheren, maar wel voor mijn teamproject. Ik doe dit met een SSH-sleutel die op mijn laptop is opgeslagen.
 
-## Samenvatting
 Kort gezegd gebruik ik Version Control met GitHub om mijn projecten te beheren en te delen met anderen. Ik commit mijn wijzigingen regelmatig, schrijf duidelijke commit-berichten en gebruik zowel de commandoregel als de GUI om mijn repositories te beheren.
