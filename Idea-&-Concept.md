@@ -23,4 +23,8 @@ Optioneel:
 - Welke groepen ze al zitten
 - Met wie ze bevriend zijn
 
-Met deze informatie kunnen gebruikers de meest geschikte groepsgenoot vinden om samen te gamen. 
+Met deze informatie kunnen gebruikers de meest geschikte groepsgenoot vinden om samen te gamen.
+
+![88ac259dc311f72a38e1a2de923ce8ae](https://user-images.githubusercontent.com/112858653/231906687-7cb646e6-750a-4289-82d3-37fa1d449100.gif)
+
+Bron GIF: Bioshock 2 GIF. Chavis, L. (2021, January 16). Fancy Fiction. Pinterest. https://nl.pinterest.com/pin/714524297131081417/
