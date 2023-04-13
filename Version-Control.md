@@ -8,11 +8,11 @@ Wanneer ik commit messages schrijf, probeer ik zo duidelijk mogelijk te zijn en 
 - Een korte en duidelijke samenvatting van de wijzigingen die zijn toegepast aan het project. 
 
 ### Hier zien je voorbeelden van een goede korte  commit messages:
-``` FIX: voor bugfixes ```
-``` DOC: commentaar voor verduidelijking of documentatie ```
-``` FEAT: toevoegen van nieuwe code of functies ```
-``` REF: refactoring om code te verbeteren ```
-``` ADD: aanmaken of bewerken van mapstructuur, toevoegen van bestanden ```
+- ``` FIX: voor bugfixes ```
+- ``` DOC: commentaar voor verduidelijking of documentatie ```
+- ``` FEAT: toevoegen van nieuwe code of functies ```
+- ``` REF: refactoring om code te verbeteren ```
+- ``` ADD: aanmaken of bewerken van mapstructuur, toevoegen van bestanden ```
 
 ### Tips: Commit messages zijn meestal korter dan 50 woorden, dus wees kort en duidelijk.
 
