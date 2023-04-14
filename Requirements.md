@@ -36,3 +36,7 @@ Gebruikersaccount aanmaken en beheren:
 - Ondersteuning voor fysieke evenementen of locatiegebaseerde diensten
 
 Deze link heb ik gebruikt voor hulp middel: [What is MoSCoW prioritization?](https://airfocus.com/glossary/what-is-moscow-prioritization/#:~:text=%E2%80%9CMoSCoW%E2%80%9D%20is%20an%20acronym%20for,included%20to%20help%20with%20pronunciation.)
+
+![giphy](https://user-images.githubusercontent.com/112858653/231909221-c260ec32-ca34-426f-a48c-6c0e8b2ca39d.gif)
+
+Bron Gif: Dead Space. Giphy. (n.d.). Dead Space GIFs on GIPHY - Be Animated. GIPHY. https://giphy.com/deadspace
