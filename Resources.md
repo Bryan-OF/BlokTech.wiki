@@ -15,7 +15,6 @@
 - Express.js - how to reload page after inserting data to the database. (z.d.). Stack Overflow. https://stackoverflow.com/questions/69146086/express-js-how-to-reload-page-after-inserting-data-to-the-database
 - Lacerda, C. (2021, 8 juni). Automatically refresh the browser on Node / Express server changes 🚀 DEV Community. https://dev.to/cassiolacerda/automatically-refresh-the-browser-on-node-express-server-changes-x1f680-1k0o
 - How to reload current page in Express.js? (z.d.). Stack Overflow. https://stackoverflow.com/questions/15825333/how-to-reload-current-page-in-express-js
-- 
 
 ## EJS
 - How do you do a for loop/for each in EJS? (z.d.). Stack Overflow. https://stackoverflow.com/questions/49264980/how-do-you-do-a-for-loop-for-each-in-ejs
@@ -40,13 +39,16 @@
 ## Editor config
 - EditorConfig Team. (z.d.). EditorConfig. https://editorconfig.org/
 
-## javascript function
+## Javascript function
 - freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 - Ubah, K. (2021, 2 juni). Fetch API – How to Make a GET Request and POST Request in JavaScript. freeCodeCamp.org. https://www.freecodecamp.org/news/how-to-make-api-calls-with-fetch/
 - inspiration: K. (z.d.-a). project_tech/java.js at main · KyaraFrankena/project_tech. GitHub. https://github.com/KyaraFrankena/project_tech/blob/main/static/script/java.js
 
 ## API Platform
 - Postman. (z.d.). https://www.postman.com/
+
+## Page icons
+- Ikatyang. (2022, 9 november). emoji-cheat-sheet/README.md at master · ikatyang/emoji-cheat-sheet. GitHub. https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md#computer
 
 ## NPM
 - npm: multer. (z.d.). npm. https://www.npmjs.com/package/multer#readme
